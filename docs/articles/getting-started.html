@@ -6,6 +6,11 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <title>Getting Started with survivalMPL • survivalMPL</title>
+<!-- favicons --><link rel="icon" type="image/png" sizes="96x96" href="../favicon-96x96.png">
+<link rel="icon" type="”image/svg+xml”" href="../favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="icon" sizes="any" href="../favicon.ico">
+<link rel="manifest" href="../site.webmanifest">
 <script src="../lightswitch.js"></script><script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <link href="../deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
 <script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
@@ -46,7 +51,6 @@
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Censoring and truncation</h6></li>
     <li><a class="dropdown-item" href="../articles/right-censoring.html">Right Censoring</a></li>
-    <li><a class="dropdown-item" href="../articles/left-censoring.html">Left Censoring</a></li>
     <li><a class="dropdown-item" href="../articles/interval-censoring.html">Interval Censoring</a></li>
     <li><a class="dropdown-item" href="../articles/left-truncation.html">Left Truncation</a></li>
     <li><hr class="dropdown-divider"></li>
@@ -83,8 +87,7 @@
 
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
-
-      <h1>Getting Started with survivalMPL</h1>
+      <img src="../logo.png" class="logo" alt=""><h1>Getting Started with survivalMPL</h1>
             
       
 
@@ -126,7 +129,7 @@ naturally to censoring schemes the partial likelihood cannot handle.</p>
 <p>The development version:</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># install.packages("remotes")</span></span>
-<span><span class="fu">remotes</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"survivalMPL/survivalMPL"</span><span class="op">)</span></span></code></pre></div>
+<span><span class="fu">remotes</span><span class="fu">::</span><span class="fu"><a href="https://remotes.r-lib.org/reference/install_github.html" class="external-link">install_github</a></span><span class="op">(</span><span class="st">"survivalMPL/survivalMPL"</span><span class="op">)</span></span></code></pre></div>
 <p>Then attach it alongside <code>survival</code>, which provides the
 <code><a href="https://rdrr.io/pkg/survival/man/Surv.html" class="external-link">Surv()</a></code> response constructor:</p>
 <div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
@@ -322,12 +325,11 @@ generics:</p>
 <h2 id="where-to-go-next">Where to go next<a class="anchor" aria-label="anchor" href="#where-to-go-next"></a>
 </h2>
 <p>The tutorials work through one censoring scheme at a time
-(<strong>Right Censoring</strong>, <strong>Left Censoring</strong>,
-<strong>Interval Censoring</strong>, <strong>Left Truncation</strong>),
-each with a complete worked example. Three further articles cover the
-modelling choices: <strong>Control Parameters</strong> on tuning a fit,
-<strong>Basis Functions for the Baseline Hazard</strong>, and
-<strong>Comparing <code><a href="https://rdrr.io/pkg/survival/man/coxph.html" class="external-link">coxph()</a></code> and
+(<strong>Right Censoring</strong>, <strong>Interval Censoring</strong>,
+<strong>Left Truncation</strong>), each with a complete worked example.
+Three further articles cover the modelling choices: <strong>Control
+Parameters</strong> on tuning a fit, <strong>Basis Functions for the
+Baseline Hazard</strong>, and <strong>Comparing <code><a href="https://rdrr.io/pkg/survival/man/coxph.html" class="external-link">coxph()</a></code> and
 <code><a href="../reference/coxph_mpl.html">coxph_mpl()</a></code></strong> on the same data.</p>
 <p>See <code><a href="../reference/coxph_mpl.html">?coxph_mpl</a></code> and <code><a href="../reference/coxph_mpl.control.html">?coxph_mpl.control</a></code> for
 the full argument lists.</p>

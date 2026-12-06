@@ -5,7 +5,7 @@ Penalised maximum likelihood fits for Cox proportional hazards models with right
 ## Features
 - Cox PH models with right, left, and interval censoring
 - Smoothed baseline hazard with multiple basis choices
-- Penalised likelihood with REML or fixed smoothing
+- Penalised likelihood with automatic (marginal likelihood) or fixed smoothing
 - Inference for coefficients, baseline hazard/survival, predictions, and residuals
 
 ## Installation
@@ -27,11 +27,7 @@ lung <- na.omit(lung[, c("time", "status", "age", "sex", "ph.karno", "wt.loss")]
 fit_lung <- coxph_mpl(
   Surv(time, status == 2) ~ age + sex + ph.karno + wt.loss,
   data = lung,
-  control = coxph_mpl.control(
-    n.obs = sum(lung$status == 2),
-    max.iter = c(40, 2000, 4000),
-    smooth = 0
-  )
+  tol  = 1e-05
 )
 
 summary(fit_lung)

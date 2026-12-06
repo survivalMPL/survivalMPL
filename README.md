@@ -1,4 +1,4 @@
-# survivalMPL
+# survivalMPL <img src="man/figures/logo.png" align="right" height="139" alt="survivalMPL logo" />
 
 <!-- badges: start -->
 [![CRAN status](https://www.r-pkg.org/badges/version/survivalMPL)](https://CRAN.R-project.org/package=survivalMPL)
@@ -10,7 +10,7 @@ Penalised maximum likelihood fits for Cox proportional hazards models with right
 ## Features
 - Cox PH models with right, left, and interval censoring
 - Smoothed baseline hazard with multiple basis choices
-- Penalised likelihood with REML or fixed smoothing
+- Penalised likelihood with automatic (marginal likelihood) or fixed smoothing
 - Inference for coefficients, baseline hazard/survival, predictions, and residuals
 
 ## Installation
@@ -30,11 +30,7 @@ lung <- na.omit(lung[, c("time", "status", "age", "sex", "ph.karno", "wt.loss")]
 fit_lung <- coxph_mpl(
   Surv(time, status == 2) ~ age + sex + ph.karno + wt.loss,
   data = lung,
-  control = coxph_mpl.control(
-    n.obs = sum(lung$status == 2),
-    max.iter = c(40, 2000, 4000),
-    smooth = 0
-  )
+  tol  = 1e-05
 )
 
 summary(fit_lung)
@@ -47,13 +43,9 @@ data(bcos2)
 
 fit_bcos <- coxph_mpl(
   Surv(left, right, type = "interval2") ~ treatment,
-  data = bcos2,
-  control = coxph_mpl.control(
-    basis = "msplines",
-    n.obs = nrow(bcos2),
-    max.iter = c(40, 2000, 4000),
-    smooth = 0
-  )
+  data   = bcos2,
+  basis  = "msplines",
+  smooth = 0
 )
 
 summary(fit_bcos)

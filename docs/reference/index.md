@@ -26,9 +26,6 @@
 - [`hiroshima`](https://CRAN.R-project.org/package=survivalMPL/reference/hiroshima.md)
   : Atomic Bomb Survivor Mortality Data (Life Span Study Report 14)
 
-- [`hiv`](https://CRAN.R-project.org/package=survivalMPL/reference/hiv.md)
-  : Pseudo-HIV Seroconversion Data
-
 - [`list_bases()`](https://CRAN.R-project.org/package=survivalMPL/reference/list_bases.md)
   : List All Registered Bases
 
@@ -57,3 +54,10 @@
 - [`survivalMPL-package`](https://CRAN.R-project.org/package=survivalMPL/reference/survivalMPL-package.md)
   [`survivalMPL`](https://CRAN.R-project.org/package=survivalMPL/reference/survivalMPL-package.md)
   : Penalised Maximum Likelihood for Survival Analysis Models
+
+- [`vcov(`*`<coxph_mpl>`*`)`](https://CRAN.R-project.org/package=survivalMPL/reference/vcov.coxph_mpl.md)
+  [`confint(`*`<coxph_mpl>`*`)`](https://CRAN.R-project.org/package=survivalMPL/reference/vcov.coxph_mpl.md)
+  :
+
+  Variance-Covariance Matrix and Confidence Intervals for `coxph_mpl`
+  Fits

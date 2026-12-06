@@ -1,6 +1,6 @@
 Package: survivalMPL
 Title: Penalised Maximum Likelihood for Survival Analysis Models
-Version: 0.2-4.9004
+Version: 0.2-4.9005
 Date: 2025-03-23
 Authors@R: c(
   person("Dominique-Laurent", "Couturier",
@@ -17,6 +17,7 @@ Description: Estimate the regression coefficients and the baseline hazard
       function is provided.
 Depends: R (>= 3.5.0), survival, stats, MASS
 Suggests: knitr,
+    icpack,
     rmarkdown,
     pkgdown,
     pkgload,
