@@ -115,6 +115,6 @@ test_that("an intercept-only fit degrades quietly rather than erroring", {
 
   V <- vcov(fit0)
   expect_identical(dim(V), c(1L, 1L))
-  expect_equal(unname(sqrt(diag(V))), unname(fit0$se$Beta$M2QM2))
+  expect_equal(unname(sqrt(diag(V))), as.numeric(unname(fit0$se$Beta$M2QM2)))
   expect_identical(dim(confint(fit0)), c(1L, 2L))
 })
